@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.9](https://github.com/hausofweb/how-docker-images/compare/actions-runner@1.1.8...actions-runner@1.1.9) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency cli/cli to v2.106.1 ([#55](https://github.com/hausofweb/how-docker-images/issues/55)) ([70b0f3b](https://github.com/hausofweb/how-docker-images/commit/70b0f3b4815659dc6f912c4aa62c38854489b4e2))
+* **deps:** Update dependency pnpm to v12.25.1 ([#52](https://github.com/hausofweb/how-docker-images/issues/52)) ([175ad91](https://github.com/hausofweb/how-docker-images/commit/175ad912dfd49faa4b652b9f179095d22ef64016))
+* **deps:** Update dependency pnpm to v12.26.0 ([#54](https://github.com/hausofweb/how-docker-images/issues/54)) ([ceb46e7](https://github.com/hausofweb/how-docker-images/commit/ceb46e790683efc523e41e4f434aacee39322e46))
+
 ## [1.1.8](https://github.com/hausofweb/how-docker-images/compare/actions-runner@1.1.7...actions-runner@1.1.8) (2026-11-25)
 
 
