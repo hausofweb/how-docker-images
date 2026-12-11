@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.9](https://github.com/hausofweb/how-docker-images/compare/actions-runner@1.1.8...actions-runner@1.1.9) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency cli/cli to v2.106.1 ([#55](https://github.com/hausofweb/how-docker-images/issues/55)) ([70b0f3b](https://github.com/hausofweb/how-docker-images/commit/70b0f3b4815659dc6f912c4aa62c38854489b4e2))
+* **deps:** Update dependency cli/cli to v2.107.0 ([#58](https://github.com/hausofweb/how-docker-images/issues/58)) ([1c7ebf9](https://github.com/hausofweb/how-docker-images/commit/1c7ebf95f869f32552cf7e66be70ae555d8fa406))
+* **deps:** Update dependency pnpm to v12.25.1 ([#52](https://github.com/hausofweb/how-docker-images/issues/52)) ([175ad91](https://github.com/hausofweb/how-docker-images/commit/175ad912dfd49faa4b652b9f179095d22ef64016))
+* **deps:** Update dependency pnpm to v12.26.0 ([#54](https://github.com/hausofweb/how-docker-images/issues/54)) ([ceb46e7](https://github.com/hausofweb/how-docker-images/commit/ceb46e790683efc523e41e4f434aacee39322e46))
+* **deps:** Update dependency pnpm to v12.28.0 ([#56](https://github.com/hausofweb/how-docker-images/issues/56)) ([75c5945](https://github.com/hausofweb/how-docker-images/commit/75c59450853c3b53700ab9c9423ff157881fe9a2))
+* **deps:** Update dependency pnpm to v12.29.0 ([#59](https://github.com/hausofweb/how-docker-images/issues/59)) ([2d8b038](https://github.com/hausofweb/how-docker-images/commit/2d8b038bf06886e5b75dbd1a5f4693c2e256907a))
+* **deps:** Update ghcr.io/actions/actions-runner Docker tag to v2.339.0 ([#57](https://github.com/hausofweb/how-docker-images/issues/57)) ([210836e](https://github.com/hausofweb/how-docker-images/commit/210836edeb83cb7eec108dd1f3e089d92869bf09))
+
 ## [1.1.8](https://github.com/hausofweb/how-docker-images/compare/actions-runner@1.1.7...actions-runner@1.1.8) (2026-11-25)
 
 
