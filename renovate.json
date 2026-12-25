@@ -1,7 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", "group:allNonMajor"],
-  "labels": ["dependencies"],
+  "extends": ["github>hausofweb/renovate-config"],
   "packageRules": [
     {
       "matchManagers": ["dockerfile", "custom.regex"],
@@ -12,22 +11,6 @@
       "description": "The GitHub CLI version and its per-arch .deb digests must move together, or the build's SHA-256 check fails",
       "matchDepNames": ["cli/cli"],
       "groupName": "GitHub CLI"
-    },
-    {
-      "matchUpdateTypes": ["minor", "patch", "digest", "pin"],
-      "matchCurrentVersion": "!/^v?0\\./",
-      "automerge": true,
-      "automergeType": "pr",
-      "platformAutomerge": true
-    },
-    {
-      "matchUpdateTypes": ["minor", "patch"],
-      "matchCurrentVersion": "/^v?0\\./",
-      "groupName": null
-    },
-    {
-      "matchUpdateTypes": ["major"],
-      "automerge": false
     }
   ],
   "customManagers": [
