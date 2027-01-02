@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.11](https://github.com/hausofweb/how-docker-images/compare/actions-runner@1.1.10...actions-runner@1.1.11) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency pnpm to v12.31.0 ([#65](https://github.com/hausofweb/how-docker-images/issues/65)) ([4c6d5e6](https://github.com/hausofweb/how-docker-images/commit/4c6d5e63b07094e9da5622b1349da2914988bf09))
+
 ## [1.1.10](https://github.com/hausofweb/how-docker-images/compare/actions-runner@1.1.9...actions-runner@1.1.10) (2026-12-18)
 
 
